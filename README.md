@@ -45,7 +45,7 @@ dependencies {
 }
 ```
 
-3. **Add an Example OpMode:** Copy [`TEcamTeleOpExample.java`](https://github.com/TrialandError37267/TEcam/blob/main/TEcamTeleOpExample.java) or [`TEcamAutoExample.java`](https://github.com/TrialandError37267/TEcam/blob/main/TEcamAutoExample.java) into your `TeamCode` source folder, sync Gradle, and open FTC Dashboard (`192.168.43.1:8080/dash`) to tune live.
+3. **Add an Example OpMode:** Copy [`TEcamTeleOpExample.java`](https://github.com/TrialandError37267/TEcam/blob/main/TEcamTeleOpExample.java) or [`TEcamAutoExample.java`](https://github.com/TrialandError37267/TEcam/blob/main/TEcamAutoExample.java) into your `TeamCode` source folder, sync Gradle, and open FTC Dashboard (`192.168.43.1:8080/dash`) to tune live or use the online web tuner on our website.
 
 ---
 
