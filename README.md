@@ -3,7 +3,8 @@
 **TEcam** is an all-in-one FTC computer vision library built by **Trial & Error (FTC Team #37267)** for **FTC BioBuzz**. It wraps `VisionPortal` and `AprilTagProcessor` so teams can track colored balls, get real-world field distances in inches, detect AprilTags, and tune settings live in FTC Dashboard without editing the library itself.
 
 * **Website & Browser Tuner:** [https://www.trialanderror37267.com/](https://www.trialanderror37267.com/)
-* **Repository:** [https://github.com/TrialandError37267/TEcam](https://github.com/TrialandError37267/TEcam)
+* **TeleOp Example:** [`TEcamTeleOpExample.java`](https://github.com/TrialandError37267/TEcam/blob/main/TEcamTeleOpExample.java)
+* **Autonomous Example:** [`TEcamAutoExample.java`](https://github.com/TrialandError37267/TEcam/blob/main/TEcamAutoExample.java)
 * **Contact & Suggestions:** `trialanderror37267@gmail.com`
 
 > **Check Back Often for Updates!** TEcam is actively maintained and updated throughout the season for **FTC BioBuzz**. New features, tuning improvements, and bug fixes are added frequently—check back often for the latest version.
@@ -44,7 +45,7 @@ dependencies {
 }
 ```
 
-3. **Create Your OpMode in `TeamCode`:** Add a TeleOp or Autonomous OpMode in your `TeamCode` source folder, sync Gradle, and open FTC Dashboard (`192.168.43.1:8080/dash`) to tune live.
+3. **Add an Example OpMode:** Copy [`TEcamTeleOpExample.java`](https://github.com/TrialandError37267/TEcam/blob/main/TEcamTeleOpExample.java) or [`TEcamAutoExample.java`](https://github.com/TrialandError37267/TEcam/blob/main/TEcamAutoExample.java) into your `TeamCode` source folder, sync Gradle, and open FTC Dashboard (`192.168.43.1:8080/dash`) to tune live.
 
 ---
 
@@ -88,12 +89,3 @@ dependencies {
 * **`tecam.boxedColors`** — List of all ball colors currently boxed in the frame.
 * **`tecam.getAllBalls()`** — Returns a list of every detected `BallDetection` (`color`, `fieldX`, `fieldY`, `pixelX`, `pixelY`, `box`).
 * **`tecam.getAprilTagDetections()`** — Returns active `AprilTagDetection` results from the built-in `AprilTagProcessor`.
-* **`tecam.setTargetEnabled("RED", false)`** — Enables or disables tracking for `"RED"`, `"BLUE"`, or `"YELLOW"`.
-* **`tecam.statusMessage`** — Current status summary string showing detected ball count, boxed color, and AprilTag count.
-* **`tecam.close()`** — Stops the FTC Dashboard camera stream, closes `VisionPortal`, and releases OpenCV `Mat` resources.
-
----
-
-## Updates & Feedback
-
-TEcam is built primarily for **FTC BioBuzz** and receives frequent updates during the season—**check back often for new releases and improvements**. For questions, suggestions, or non-BioBuzz requests, email **`trialanderror37267@gmail.com`**.
