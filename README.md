@@ -3,7 +3,7 @@
 **TEcam** is an all-in-one FTC computer vision library built by **Trial & Error (FTC Team #37267)** for **FTC BioBuzz**. It wraps `VisionPortal` and `AprilTagProcessor` so teams can track colored balls, get real-world field distances in inches, detect AprilTags, and tune settings live in FTC Dashboard without editing the library itself.
 
 * **Website & Browser Tuner:** [https://www.trialanderror37267.com/](https://www.trialanderror37267.com/)
-* **Example OpMode:** [`examples/TEcamTestOpMode.java`](examples/TEcamTestOpMode.java)
+* **Repository:** [https://github.com/TrialandError37267/TEcam](https://github.com/TrialandError37267/TEcam)
 * **Contact & Suggestions:** `trialanderror37267@gmail.com`
 
 > **Check Back Often for Updates!** TEcam is actively maintained and updated throughout the season for **FTC BioBuzz**. New features, tuning improvements, and bug fixes are added frequently—check back often for the latest version.
@@ -44,11 +44,11 @@ dependencies {
 }
 ```
 
-3. **Add the Example OpMode:** Copy [`examples/TEcamTestOpMode.java`](examples/TEcamTestOpMode.java) into your `TeamCode` source folder, sync Gradle, and open FTC Dashboard (`192.168.43.1:8080/dash`) to tune live.
+3. **Create Your OpMode in `TeamCode`:** Add a TeleOp or Autonomous OpMode in your `TeamCode` source folder, sync Gradle, and open FTC Dashboard (`192.168.43.1:8080/dash`) to tune live.
 
 ---
 
-## Every Setting & What It Means (`TEcamTestOpMode.java`)
+## Every Setting & What It Means
 
 ### Camera Mount & Shape Settings
 * **`CAMERA_HEIGHT_INCHES`** — Height of the camera lens above the floor in inches; used to calculate distance from the ground.
