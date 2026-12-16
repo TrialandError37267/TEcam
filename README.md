@@ -34,3 +34,40 @@ dependencyResolutionManagement {
         maven { url '[https://jitpack.io](https://jitpack.io)' }
     }
 }
+// --- Camera Mount & Shape Settings ---
+// CAMERA_HEIGHT_INCHES: How high the camera lens sits above the floor in inches; used to calculate distance from the ground.
+// CAMERA_PITCH_DEGREES: Downward tilt angle of the camera in degrees; used to project vertical pixels into floor distance.
+// FORWARD_OFFSET_INCHES: Forward or backward offset (in inches) added to the calculated forward distance (fieldX).
+// SIDE_OFFSET_INCHES: Left or right offset (in inches) added to the calculated sideways distance (fieldY).
+// MIN_CONTOUR_AREA: Minimum pixel area a detected shape must have to count as a target (filters out tiny noise/specks).
+// MIN_CIRCULARITY: Roundness filter (0.0 to 1.0, where 1.0 is a circle); filters out stretched or irregular shapes that aren't balls.
+// DRAW_BOUNDING_BOXES: Turns colored bounding boxes and labels on or off on the FTC Dashboard / Driver Station canvas.
+// FORCE_MJPEG: OpMode flag for MJPEG stream preference when configuring your test OpMode.
+// ROTATION_DEGREES: Rotates the camera frame (0, 90, 180, or 270 degrees) to match how your webcam is physically mounted.
+
+// --- Lighting Auto-Tune Settings ---
+// AUTO_LIGHTING_TUNE: Automatically adapts brightness (Value) and low-light Saturation bounds as overall frame brightness changes.
+// AUTO_HUE_SHIFT: Slightly shifts hue windows based on frame brightness changes so color tracking stays steady across lighting shifts.
+// AUTO_CAMERA_CONTROLS: Flag for automatic camera control behavior in your OpMode config.
+// LIGHTING_ADAPT_RATE: Smoothing speed (0.01 to 1.0) for how quickly smoothedBrightness reacts to lighting changes; higher is faster, lower is smoother.
+// VAL_WINDOW_HALF: Half-width of the brightness (Value) window around the smoothed frame brightness when AUTO_LIGHTING_TUNE is on.
+// MAX_HUE_SHIFT: Maximum number of hue steps (0..180 scale) AUTO_HUE_SHIFT is allowed to shift in either direction.
+
+// --- HSV Color Thresholds (OpenCV H: 0..180, S/V: 0..255) ---
+// RED_H_LOW / RED_H_HIGH: Low-end OpenCV Hue range for red (typically near 0–12).
+// RED_WRAP_H_LOW / RED_WRAP_H_HIGH: High-end OpenCV Hue wrap-around range for red (typically 170–180) because red sits on both ends of OpenCV's hue wheel.
+// BLUE_H_LOW / BLUE_H_HIGH: OpenCV Hue range for blue targets (e.g., 90–140).
+// YELLOW_H_LOW / YELLOW_H_HIGH: OpenCV Hue range for yellow targets (e.g., 18–38).
+// SAT_LOW / SAT_HIGH: Minimum and maximum color saturation (0–255); raising SAT_LOW ignores washed-out or gray/white reflections.
+// VAL_LOW / VAL_HIGH: Minimum and maximum brightness/value (0–255); lowering VAL_LOW helps detect balls in darker areas or shadows.
+
+// --- TEcam Outputs & Helpers ---
+// tecam.redFieldX, tecam.redFieldY: Forward and sideways distance (in inches) to the primary detected Red ball (-1 if not detected).
+// tecam.blueFieldX, tecam.blueFieldY: Forward and sideways distance (in inches) to the primary detected Blue ball (-1 if not detected).
+// tecam.yellowFieldX, tecam.yellowFieldY: Forward and sideways distance (in inches) to the primary detected Yellow ball (-1 if not detected).
+// tecam.boxedColor / tecam.boxedColors: Currently boxed ball color(s) ("RED", "BLUE", "YELLOW", or "NONE").
+// tecam.getAllBalls(): Returns a list of every detected BallDetection (color, fieldX, fieldY, pixelX, pixelY, box).
+// tecam.getAprilTagDetections(): Returns active AprilTagDetection results from the built-in AprilTagProcessor.
+// tecam.setTargetEnabled("RED", false): Enables or disables tracking for "RED", "BLUE", or "YELLOW".
+// tecam.statusMessage: Current status summary string showing detected ball count, boxed color, and AprilTag count.
+// tecam.close(): Stops the FTC Dashboard camera stream, closes VisionPortal, and releases OpenCV Mat resources.
