@@ -89,3 +89,12 @@ dependencies {
 * **`tecam.boxedColors`** — List of all ball colors currently boxed in the frame.
 * **`tecam.getAllBalls()`** — Returns a list of every detected `BallDetection` (`color`, `fieldX`, `fieldY`, `pixelX`, `pixelY`, `box`).
 * **`tecam.getAprilTagDetections()`** — Returns active `AprilTagDetection` results from the built-in `AprilTagProcessor`.
+* **`tecam.setTargetEnabled("RED", false)`** — Enables or disables tracking for `"RED"`, `"BLUE"`, or `"YELLOW"`.
+* **`tecam.statusMessage`** — Current status summary string showing detected ball count, boxed color, and AprilTag count.
+* **`tecam.close()`** — Stops the FTC Dashboard camera stream, closes `VisionPortal`, and releases OpenCV `Mat` resources.
+
+---
+
+## Updates & Feedback
+
+TEcam is built primarily for **FTC BioBuzz** and receives frequent updates during the season—**check back often for new releases and improvements**. For questions, suggestions, or non-BioBuzz requests, email **`trialanderror37267@gmail.com`**.
